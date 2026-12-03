@@ -1,4 +1,3 @@
-Yeh rahi **chhoti si README** — bas copy-paste kar dein:
 
 ```markdown
 # Zainab Chand | Frontend Developer 2027
